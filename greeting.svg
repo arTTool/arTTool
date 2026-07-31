@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="90" viewBox="0 0 800 90" role="img" aria-labelledby="title">
+  <title id="title">Hi, I'm Midnight waving hello</title>
+  <text
+    x="400"
+    y="58"
+    text-anchor="middle"
+    fill="#000000"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="38"
+    font-weight="600"
+  >Hi, I'm Midnight &#x1F44B;</text>
+</svg>
